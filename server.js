@@ -88,6 +88,7 @@ const MODEL_MAPPING = {
   'google-lighter': 'poolside/laguna-xs-2.1', // was google/gemma-3-4b-it
   'm3': 'minimaxai/minimax-m3',
   'mistral-large-4': 'mistralai/mistral-large-4-1t-a52b',
+  'kimi-k3.1-pro': 'moonshotai/kimi-k3.1-pro',
 
 };
 
