@@ -96,7 +96,10 @@ const MODEL_MAPPING = {
 const DEFAULT_MODEL = 'google/gemma-4-31b-it';
 
 // Ordered by observed reliability/speed — an early failing model delays every fallback behind it.
-const FALLBACK_MODELS = [];
+const FALLBACK_MODELS = [
+  'nvidia/nemotron-3-ultra-550b-a55b'
+];
+
 
 
 // ─── Middleware ─────────────────────────────────────────────────────────
