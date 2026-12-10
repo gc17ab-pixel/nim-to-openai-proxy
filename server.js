@@ -455,7 +455,8 @@ app.post('/v1/chat/completions', async (req, res) => {
     const baseRequest = {
       ...forwardedFields,
       temperature: temperature ?? 0.7,
-      max_tokens: Math.max(max_tokens ?? 16384, 16384),
+      max_tokens: Math.max(max_tokens ?? 8192, 8192),
+
 
       stream: true
     };
